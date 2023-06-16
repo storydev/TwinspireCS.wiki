@@ -6,7 +6,7 @@ If you wish to use TwinspireCS in your applications, clone the repository and ad
 ---
 Learn how to use Twinspire:
 
- 1. Getting Started
+ 1. [Getting Started](https://github.com/storydev/TwinspireCS/wiki/Getting-Started)
  2. Resource Management
  3. Using Dear ImGui
  4. Working with the UI

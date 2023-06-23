@@ -10,7 +10,7 @@ Learn how to use Twinspire:
 
  1. [Getting Started](https://github.com/storydev/TwinspireCS/wiki/Getting-Started)
  2. [Resource Management](https://github.com/storydev/TwinspireCS/wiki/Resource-Management)
- 3. Using Dear ImGui
+ 3. [Using Dear ImGui](https://github.com/storydev/TwinspireCS/wiki/Using-Dear-Imgui)
  4. Working with the UI
  5. Using Layouts
  6. Adding Components
